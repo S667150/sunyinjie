@@ -1,2 +1,29 @@
-# sunyinjie
-自学编程
+
+<!DOCTYPE html><html lang=zh-CN style=border-radius:50px><head><meta charset=utf-8><script>window.tracingOrigin=Math.round(1e3*performance.now())</script><script async src=../js/core/entrance.js></script><link rel=stylesheet href=../static/app.css><link rel=stylesheet href=../static/dark.css><link rel=stylesheet href=../static/material.css><link rel="shortcut icon" href=../static/image/logo@2x.png><style>.ui-icon-git{-webkit-mask:url(../static/svg/git.svg) no-repeat 50% 50%;mask:url(../static/svg/git.svg) no-repeat 50% 50%;-webkit-mask-size:cover;mask-size:cover;background-color:#000}.__hide-edu-skeleton-dom .__edu-skeleton-dom--hide{display:none!important}.__auto-hide-toolbar{overflow-x:hidden;flex:1}.__auto-hided{visibility:hidden}@media screen and (max-width:1090px){.toolbar-items:nth-child(3){display:flex}}@media screen and (max-width:930px){.toolbar-items:nth-child(2) .toolbar-item:nth-child(5),.toolbar-items:nth-child(2) .toolbar-item:nth-child(6){display:flex}}@media screen and (max-width:640px){.toolbar-items:nth-child(2) .toolbar-item-divider,.toolbar-items:nth-child(2) .toolbar-item:nth-child(1){display:flex}}@media screen and (max-width:360px){#fakeBackground{display:none!important}}</style></head><body class=dark><section id=fakeBackground style="transform:translate3d(0,0,0);z-index:9999;flex-direction:column;position:fixed;left:0;right:0;top:0;bottom:0;pointer-events:none;transition:all 1s;display:flex;outline:0"><div class=dashboard style=-webkit-app-region:drag;flex-direction:initial><div class=dashboard-hd data-tutid=tut-d69fe87d7a7b428e style=padding-top:0><div class="title-bar ui-flex" data-tutid=tut-80897a9b768541cb><div class=title-bar-ext data-tutid=tut-ea1a8dc11bd741af style=-webkit-app-region:no-drag><a class=title-bar-close data-tutid=tut-279f5be0be884da5><i class=ui-icon-circle data-tutid=tut-4494e441a6ea4830></i></a><a class=title-bar-minimize data-tutid=tut-107f46557a04410f><i class=ui-icon-circle data-tutid=tut-f021cfb1634f43ad></i></a></div></div><div class=dashboard-navigator data-tutid=tut-84c1c7c83457497b><section class=dashboard-menu data-tutid=tut-fe6c40a998a94583><div data-tutid=tut-c3594a3bab044f28 id=tut-c3594a3bab044f28><div class="dashboard-menu-item dashboard-menu-item-selected" data-tutid=tut-a471dc48311b44fb><i class=ui-icon-mini-program-outline></i><span>小程序</span></div><div class="dashboard-menu-item __edu-skeleton-dom--hide" data-tutid=tut-eeea4e4bed384534><i class=ui-icon-mini-game-filled></i><span>小游戏</span></div><div class="dashboard-menu-item __edu-skeleton-dom--hide" data-tutid=tut-25e946d3fa3f4410><i class=ui-icon-mini-code-outline></i><span>代码片段</span></div></div></section><section class="dashboard-menu __edu-skeleton-dom--hide" data-tutid=tut-cc7c56b2199348cf><div class=dashboard-menu-title data-tutid=tut-43476fc4d36b4070><i class=ui-icon-official-web-project-filled></i><span>公众号网页</span></div></section><section class="dashboard-menu __edu-skeleton-dom--hide" data-tutid=tut-8fa1f8a3aa144421><div class=dashboard-menu-title data-tutid=tut-4540fa9d57344698><i class=ui-icon-other-project-filled></i><span>其他</span></div></section></div><div class=dashboard-account-box data-tutid=tut-b4e9726dd0c74490><img class="avatar ui-icon-default-avatar"></div></div><div class=dashboard-bd><div class=dashboard-content><div class=dashboard-type data-type=miniprogram data-tutid=tut-4a1344f349fa488e><div class=dashboard-title title=小程序 data-tutid=tut-a82525f6dc274a9e><span class=dashboard-title__main>小程序</span><span class=dashboard-title__sub>编辑、调试小程序</span><span class="dashboard-title__sub dashboard-desc" data-tutid=tut-1ef579600b2f448d style=-webkit-app-region:no-drag></span></div><div class="dashboard-actions dashboard-actions-bd" data-tutid=tut-46ea341df4554502><div class=dashboard-actions-input-wrapper><i class=ui-icon-searching-outlined></i><input class="ui-input dashboard-actions__input" placeholder=搜索 data-tutid=tut-bf78be0170bc43cb value=""></div><div class=dashboard-actions-bd__spacer></div><a class=dashboard-actions-bd__-a-btn data-tutid=tut-33ef532263764835>导入</a><a class=dashboard-actions-bd__-a-btn data-tutid=tut-33ef532263764835>管理</a></div></div><div class=project-cards><div class=project-card><div class=project-create><i class=project-create-icon></i></div></div><div class=project-card><div class=project-card-cover style=background:#fff></div><div class=project-card-logo><img src="https://mmbiz.qpic.cn/mmbiz_png/icTdbqWNOwNQ0ia79enzYJBsZ3CIkLQGe39qeOxbpT9oM9KaCthzBa0PF75xzBGjZQGlM69TDggxpNX7ACibCjjtw/0?wx_fmt=png"></div></div><div class=project-card><div class=project-card-cover style=background:#fff></div><div class=project-card-logo><img src="https://mmbiz.qpic.cn/mmbiz_png/icTdbqWNOwNQ0ia79enzYJBsZ3CIkLQGe39qeOxbpT9oM9KaCthzBa0PF75xzBGjZQGlM69TDggxpNX7ACibCjjtw/0?wx_fmt=png"></div></div></div></div><div class=dashboard-toolbar><a class=dashboard-toolbar-item></a><div class=dashboard-actions></div></div></div></section><script>(function () {
+    const isEdu = nw.App.manifest?.versionType === "5" // 教育版是5
+    if (isEdu) {
+      document.body.classList.add("__hide-edu-skeleton-dom");
+    }
+  })();</script><script>// require('nw.gui').Window.get().showDevTools();
+  try {
+    // 事实上目前 entrance location.search 是拿不到 theme，只能 尝试从 localstorage 拿
+    const settinsStr = localStorage.getItem('reduxPersist:settings') || '{}'
+    const settings = JSON.parse(settinsStr)
+    const theme = settings.appearance.theme
+    if (theme === "white") {
+      document.body.classList.remove("dark");
+    }
+  } catch (err) {
+    console.log(err)
+  }</script><div id=container class=container></div><script>(function () {
+    const Win = nw.Window.get();
+    // Win.showDevTools()
+    if (Win) {
+      // 项目列表窗口不允许 resize 需要提前禁止
+      Win.setResizable(false)
+      // #3807 考虑拓展屏居中
+      const realCenterX = Math.round((screen.availWidth - Win.width) / 2 + screen.availLeft || 0)
+      const realCenterY = Math.round((screen.availHeight - Win.height) / 2 + screen.availTop || 0)
+      Win.moveTo(realCenterX, realCenterY)
+    }
+  })();</script></body></html>
